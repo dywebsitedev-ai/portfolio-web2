@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+
+img{
+    object-fit: cover;
+}
+
+body{
+    padding-top: 80px;
+    background-color: #1e1e1e;
+}
+
+nav{
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(30, 30, 30, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid #333;
+    height: 80px;
+}
+
+nav .logo{
+    font-size: 33px;
+    color: #fff;
+    font-weight: 400;
+}
+
+header{
+    display: flex;
+    padding: 0 50px;
+    margin-top: 40px;
+    height: auto;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+}
+
+header .text{
+    width: 100%;
+}
+
+header .text h1{
+    margin: 10px 0;
+    font-size: 200%;
+    color: #fff;
+}
+
+header .text p{
+    margin: 10px 0;
+    font-size: 70%;
+    color: #777;
+}
+
+header img{
+    margin-right: 30px;
+    width: 33%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.link{
+    padding: 10px 20px;
+    border-bottom: 1px solid #333;
+}
+
+.link h3{
+    color:#777;
+    font-size: 29px;
+    font-weight: 300;
+}
+
+.link a{
+    display: flex;
+    align-items: center;
+    background-color: #777;
+    width: 100%;
+    padding: 10px;
+    margin: auto;
+    margin-top: 13px;
+    border-radius: 60px;
+    justify-content: center;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.link a i{
+    color: #000;
+    background-color: #fff;
+    font-size: 24px;
+    border-radius: 50%;
+    padding: 6px;
+}
+
+.link a span{
+    color: #fff;
+    font-size: 22px;
+    margin-left: 10px;
+}
+
+.image{
+    display: flex;
+    gap: 1px;
+    padding: 20px;
+    border-bottom: 1px solid #333;
+}
+
+.image img{
+    margin: 0 auto;
+    width: 30%;
+    height: auto;
+    border-radius: 20px;
+    align-items: center;
+}
+
+@media (max-width: 768px){
+.image{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+.image img{
+    display: block;
+    margin: 0 auto;
+    width: 90%;
+    height: auto;
+    align-items: center;
+    border-radius: 20px;
+}
+}
+
+footer{
+    margin-top: 60px;
+    padding: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+    border-top: 1px solid #333;
+}
