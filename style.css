@@ -19,9 +19,24 @@ img{
 body{
     padding-top: 80px;
     background-color: #1e1e1e;
+
+    background-image: url("dominik-mayer-25.jpg ");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6); 
+    z-index: -1;
 }
 
 nav{
+    z-index: 999999;
     position:fixed;
     top: 0;
     left: 0;
@@ -91,7 +106,7 @@ header img{
 .link a{
     display: flex;
     align-items: center;
-    background-color: #777;
+    background-color: rgba(119,119,119,0.5);    
     width: 100%;
     padding: 10px;
     margin: auto;
@@ -121,6 +136,7 @@ header img{
     gap: 1px;
     padding: 20px;
     border-bottom: 1px solid #333;
+    justify-content: center;
 }
 
 .image img{
@@ -149,6 +165,30 @@ header img{
 }
 }
 
+.bio{
+    padding: 0 20px;
+}
+
+.bio h2{
+    color: #fff;
+}
+
+.bio .des{
+    margin-top: 7px;
+    color: #fff;
+}
+
+.bio h4{
+    color: #fff;
+}
+
+.bio h4 span{
+    padding: 0 10px;
+    font-weight: 50;
+    font-size: 15px;
+    color: #777;
+}
+
 footer{
     margin-top: 60px;
     padding: 20px;
@@ -156,4 +196,66 @@ footer{
     font-size: 13px;
     color: #777;
     border-top: 1px solid #333;
+}
+
+@keyframes fadeUp {
+    from{
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+nav,
+header,
+.link,
+.image,
+.bio,
+footer{
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards;
+}
+
+nav{ animation-delay: 0s; }
+header{ animation-delay: 0.1s; }
+.link{ animation-delay: 0.2s; }
+.image{ animation-delay: 0.3s; }
+.bio{ animation-delay: 0.4s; }
+footer{ animation-delay: 0.5s; }
+
+.image img{
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.image img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+}
+
+header img{
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+header img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+}
+
+.link a{
+    transition: transform 0.25s ease;
+}
+
+.link a:hover{
+    transform: scale(1.03);
+}
+
+.link a i{
+    transition: transform 0.3s ease;
+}
+
+.link a:hover i{
+    transform: rotate(10deg) scale(1.1);
 }
